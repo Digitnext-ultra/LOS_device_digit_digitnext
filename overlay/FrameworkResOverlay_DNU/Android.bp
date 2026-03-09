@@ -1,0 +1,7 @@
+runtime_resource_overlay {
+    name: "FrameworkResOverlay_DNU",
+    manifest: "AndroidManifest.xml",
+    resource_dirs: ["res"],
+    vendor: true,
+    sdk_version: "current",
+}

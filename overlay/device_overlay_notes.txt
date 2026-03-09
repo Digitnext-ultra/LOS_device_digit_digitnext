@@ -1,0 +1,47 @@
+Device overlay notes (stock rooted device)
+Date collected: 2026-02-22
+
+Overlay packages found (vendor/overlay/*.apk):
+- FrameworkResOverlay.apk
+  package: com.mediatek.frameworkresoverlay
+  target: android
+  static priority: 1
+- FrameworkResOverlayExt.apk
+  package: com.mediatek.FrameworkResOverlayExt
+  target: android
+  static priority: 2
+- MtkSettingsResOverlay.apk
+  package: com.mediatek.MtkSettingsResOverlay
+  target: com.android.settings
+  static priority: 1
+- SettingsProviderResOverlay.apk
+  package: com.mediatek.SettingsProviderResOverlay
+  target: com.android.providers.settings
+  static priority: 1
+- WifiResOverlay.apk
+  package: com.android.wifi.resources.overlay
+  target: com.android.wifi.resources
+  targetName: WifiCustomization
+  static priority: 0
+- SystemUIResOverlay.apk
+  package: com.mediatek.systemuiresoverlay
+  target: com.android.systemui
+  static priority: 1
+  note: overlay manager shows STATE_NO_IDMAP and the APK has no resources; effectively no-op
+
+framework-res.apk dimension values (from /system/framework/framework-res.apk):
+- status_bar_height_portrait: 24dp
+- status_bar_height_landscape: @dimen/status_bar_height_portrait
+- status_bar_height_default: 24dp
+- status_bar_height: portrait/land references above
+- navigation_bar_height: 48dp (sw900dp: 56dp)
+- navigation_bar_height_landscape: 48dp (sw900dp: 56dp)
+- navigation_bar_height_portrait: sw600dp 56dp, sw720dp @dimen/navigation_bar_height
+- navigation_bar_width: 48dp
+- rounded_corner_radius: 0dp
+- rounded_corner_radius_top: 0dp
+- rounded_corner_radius_bottom: 0dp
+- rounded_corner_radius_adjustment: 0px
+- rounded_corner_radius_top_adjustment: 0px
+- rounded_corner_radius_bottom_adjustment: 0px
+- rounded_corner_content_padding: 0dp
